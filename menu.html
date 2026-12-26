@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Menu - Sky's Cozy Corner Café</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <nav class="navbar">
+      <h2 class="logo">Sky's Cozy Corner</h2>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="menu.html">Menu & Order</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="container">
+      <h1>Our Menu</h1>
+      <table class="menu-table">
+        <thead>
+          <tr>
+            <th>Food or Drink</th>
+            <th>Description</th>
+            <th>Price</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Caramel Latte</td>
+            <td>Espresso, steamed milk, and sweet caramel drizzle</td>
+            <td>$4.50</td>
+          </tr>
+          <tr>
+            <td>Iced Matcha Latte</td>
+            <td>Japanese green tea whisked with cold milk</td>
+            <td>$4.75</td>
+          </tr>
+          <tr>
+            <td>Butter Croissant</td>
+            <td>Flaky, golden French pastry baked fresh</td>
+            <td>$3.00</td>
+          </tr>
+          <tr>
+            <td>Strawberry Cake</td>
+            <td>Soft vanilla cake with whipped cream and berries</td>
+            <td>$5.25</td>
+          </tr>
+          <tr>
+            <td>Chocolate Chip Cookie</td>
+            <td>Warm, chewy cookie loaded with dark chocolate</td>
+            <td>$2.50</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section class="container">
+      <h2>Place an Order</h2>
+      <form class="order-form">
+        <label for="name">Your Name:</label>
+        <input type="text" id="name" name="name" placeholder="Enter your name" required>
+
+        <label for="email">Email Address:</label>
+        <input type="email" id="email" name="email" placeholder="example@email.com" required>
+
+        <label for="food">Choose Food or Drink:</label>
+        <select id="food" name="food">
+          <option value="latte">Caramel Latte</option>
+          <option value="matcha">Iced Matcha Latte</option>
+          <option value="croissant">Butter Croissant</option>
+          <option value="cake">Strawberry Cake</option>
+          <option value="cookie">Chocolate Chip Cookie</option>
+        </select>
+
+        <label for="quantity">Quantity:</label>
+        <input type="number" id="quantity" name="quantity" min="1" max="10" value="1">
+
+        <button type="submit" class="submit-btn">Order Now</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 Sky's Cozy Corner Café | Open Daily 8:00 AM – 8:00 PM</p>
+  </footer>
+
+</body>
+</html>
